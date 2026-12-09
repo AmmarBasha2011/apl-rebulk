@@ -1,20 +1,20 @@
 {
-  "name": "rebulk",
-  "package": "rebulk",
-  "version": "1.0.0",
-  "title": "مكتبة rebulk — مكتبة rebulk للغة APL للغة APL",
-  "description": "مكتبة rebulk للغة APL. كلمات عربية للغة APL تلف حزمة rebulk.",
-  "entry": "rebulk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rebulk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rebulk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rebulk"
+ "name": "rebulk",
+ "package": "rebulk",
+ "version": "1.0.0",
+ "title": "مكتبة rebulk للغة APL",
+ "description": "مكتبة rebulk للغة APL. كلمات عربية للغة APL تلف حزمة rebulk.",
+ "entry": "rebulk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rebulk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rebulk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rebulk"
 }
