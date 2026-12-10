@@ -3,7 +3,7 @@
  "package": "rebulk",
  "version": "1.0.0",
  "title": "مكتبة rebulk للغة APL",
- "description": "مكتبة rebulk للغة APL. كلمات عربية للغة APL تلف حزمة rebulk.",
+ "description": "تعريف أنماط بحث متقدمة بكميات بأسماء عربية: المطابقة والسلاسل.",
  "entry": "rebulk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
